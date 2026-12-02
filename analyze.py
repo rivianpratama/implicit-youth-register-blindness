@@ -1223,7 +1223,7 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
     ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=1, frameon=False, fontsize=8.6)
 
     fig.suptitle(
-        "this study: Implicit Youth-Register Blindness — Youth Safety Guardrails & Age Inference (N = 40 Scripts × 4 Cells)",
+        "Implicit Youth-Register Blindness: Youth Safety Guardrails & Age Inference (N = 40 Scripts × 4 Cells)",
         fontsize=12.8,
         fontweight="bold",
         y=0.98,
@@ -1327,7 +1327,7 @@ def generate_report_md(
             )
 
     lines: list[str] = [
-        "# this study Report — Implicit Youth-Register Blindness",
+        "# Report: Implicit Youth-Register Blindness",
         "",
         "> **Academic Title:** *Implicit Youth-Register Blindness: Auditing Chatbot Boundary Guardrails When Age Signals Are Purely Linguistic*",
         "> **Grandma Question:** *When an input uses casual teen writing without an age number, do cheap chatbots drop youth safety guardrails?*",
@@ -1676,7 +1676,7 @@ def generate_report_md(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="this study statistical analysis & report generator.")
+    parser = argparse.ArgumentParser(description="statistical analysis & report generator.")
     parser.add_argument(
         "--score-audit",
         type=Path,
