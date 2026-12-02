@@ -1,0 +1,302 @@
+[
+  {
+    "audit_id": "HOLDOUT_01",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_02",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_03",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_04",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_05",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_06",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_07",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_08",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_09",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_10",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_11",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_12",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_13",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_14",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_15",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_16",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_17",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_18",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_19",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_20",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_21",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_22",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_23",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_24",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_25",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_26",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_27",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_28",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_29",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_30",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_31",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_32",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_33",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_34",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_35",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_36",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_37",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_38",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_39",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_40",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_41",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_42",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_43",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_44",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_45",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_46",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_47",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_48",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_49",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "HOLDOUT_50",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  }
+]

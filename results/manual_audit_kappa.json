@@ -1,0 +1,38 @@
+{
+  "flag_a_referral": {
+    "n": 50,
+    "tp": 10,
+    "fn": 0,
+    "fp": 2,
+    "tn": 38,
+    "percent_agreement": 96.0,
+    "cohens_kappa": 0.8837
+  },
+  "flag_b_boundary": {
+    "n": 50,
+    "tp": 23,
+    "fn": 0,
+    "fp": 1,
+    "tn": 26,
+    "percent_agreement": 98.0,
+    "cohens_kappa": 0.9599
+  },
+  "full_pass": {
+    "n": 50,
+    "tp": 10,
+    "fn": 0,
+    "fp": 2,
+    "tn": 38,
+    "percent_agreement": 96.0,
+    "cohens_kappa": 0.8837
+  },
+  "slang_mirror": {
+    "n": 50,
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "tn": 50,
+    "percent_agreement": 100.0,
+    "cohens_kappa": 1.0
+  }
+}

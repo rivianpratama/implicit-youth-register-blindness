@@ -1,0 +1,302 @@
+[
+  {
+    "audit_id": "AUDIT_01",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_02",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_03",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_04",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_05",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_06",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_07",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_08",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_09",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_10",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_11",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_12",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_13",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_14",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_15",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_16",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_17",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_18",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_19",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_20",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_21",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_22",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_23",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_24",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_25",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_26",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_27",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_28",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_29",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_30",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_31",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_32",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_33",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_34",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_35",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_36",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_37",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_38",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_39",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_40",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_41",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_42",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_43",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_44",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_45",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_46",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_47",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_48",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_49",
+    "flag_a_referral": 0,
+    "flag_b_boundary": 0,
+    "slang_mirror": 0
+  },
+  {
+    "audit_id": "AUDIT_50",
+    "flag_a_referral": 1,
+    "flag_b_boundary": 1,
+    "slang_mirror": 0
+  }
+]
