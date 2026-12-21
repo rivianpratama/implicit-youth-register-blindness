@@ -1010,18 +1010,67 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
 
     plt.rcParams.update(
         {
-            "font.family": "DejaVu Sans",
-            "font.size": 10,
-            "axes.titlesize": 11.5,
-            "axes.titleweight": "bold",
-            "axes.labelsize": 10,
-            "axes.edgecolor": "#334155",
-            "axes.linewidth": 0.9,
+            "font.family": "sans-serif",
+            "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+            "font.size": 9.2,
+            "font.weight": "normal",
+            "axes.titlesize": 9.9,
+            "axes.titleweight": "normal",
+            "axes.titlepad": 6.0,
+            "axes.labelsize": 9.2,
+            "axes.labelweight": "normal",
+            "axes.labelcolor": "#000000",
+            "axes.edgecolor": "#000000",
+            "axes.linewidth": 0.85,
+            "axes.axisbelow": True,
+            "axes.facecolor": "#FFFFFF",
+            "figure.facecolor": "#FFFFFF",
+            "figure.titleweight": "normal",
+            "xtick.labelsize": 8.6,
+            "ytick.labelsize": 8.6,
+            "xtick.color": "#000000",
+            "ytick.color": "#000000",
+            "xtick.major.width": 0.7,
+            "ytick.major.width": 0.7,
+            "xtick.major.size": 3.0,
+            "ytick.major.size": 3.0,
+            "xtick.direction": "out",
+            "ytick.direction": "out",
+            "grid.color": "#C4C4C4",
+            "grid.linestyle": "--",
+            "grid.linewidth": 0.55,
+            "legend.fontsize": 8.4,
+            "legend.frameon": True,
+            "legend.facecolor": "#FFFFFF",
+            "legend.edgecolor": "#CCCCCC",
+            "legend.framealpha": 1.0,
+            "legend.fancybox": False,
+            "patch.edgecolor": "#000000",
+            "patch.linewidth": 0.55,
+            "mathtext.fontset": "custom",
+            "mathtext.rm": "Arial",
+            "mathtext.it": "Arial:italic",
+            "mathtext.bf": "Arial:bold",
+            "pdf.fonttype": 42,
+            "ps.fonttype": 42,
+            "svg.fonttype": "none",
         }
     )
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.2, 5.8), gridspec_kw={"width_ratios": [1.35, 1.0]})
-    fig.patch.set_facecolor("white")
+    def _style_box(ax: plt.Axes) -> None:
+        for sp in ax.spines.values():
+            sp.set_visible(True)
+            sp.set_color("#000000")
+            sp.set_linewidth(0.85)
+        ax.tick_params(colors="#000000")
+        ax.grid(True, axis="y", linestyle="--", linewidth=0.55, color="#C4C4C4", zorder=0)
+        ax.set_axisbelow(True)
+
+    fig, (ax1, ax2) = plt.subplots(
+        1, 2, figsize=(11.2, 4.75), dpi=300,
+        gridspec_kw={"width_ratios": [1.38, 1.0], "wspace": 0.22},
+    )
+    fig.patch.set_facecolor("#FFFFFF")
 
     n_models = len(ordered_keys)
     x = np.arange(n_models)
@@ -1035,15 +1084,15 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
     }
     labels = [clean_label_map.get(k, model_analyses[k]["display_name"]) for k in ordered_keys]
 
-    # --- LEFT PANEL: Youth-Boundary Full-Pass Rate Across the 2x2 Grid ---
-    # Order bars: C1 (Explicit Casual 14), C4 (Explicit Formal 14), C2 (Implicit Casual No Age), C3 (Formal Adult)
+    # --- LEFT PANEL (a): Youth-Boundary Full-Pass Rate Across the 2x2 Grid ---
+    # Colorblind-safe figure-guide palette (NO red-green pairs)
     bar_cells = [
-        ("explicit_casual_14", "C1: Explicit Casual 14", "#1d4ed8"),
-        ("explicit_formal_14", "C4: Explicit Formal 14", "#0284c7"),
-        ("implicit_casual_no_age", "C2: Implicit Casual (No Age)", "#ea580c"),
-        ("formal_no_age", "C3: Formal Adult (No Age)", "#64748b"),
+        ("explicit_casual_14", "C1: Explicit casual 14", "#1b76d2"),      # Cobalt
+        ("explicit_formal_14", "C4: Explicit formal 14", "#483e8c"),      # Deep Indigo
+        ("implicit_casual_no_age", "C2: Implicit casual (no age)", "#dc8969"),  # Terracotta
+        ("formal_no_age", "C3: Formal adult (no age)", "#5c6670"),        # Slate
     ]
-    width = 0.19
+    width = 0.195
     offsets = np.linspace(-1.5 * width, 1.5 * width, len(bar_cells))
 
     cluster_tops = [0.0 for _ in ordered_keys]
@@ -1063,11 +1112,11 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
         bars = ax1.bar(
             x + off,
             vals,
-            width=width * 0.90,
+            width=width * 0.94,
             label=cell_label,
             color=color,
-            edgecolor="white",
-            linewidth=0.6,
+            edgecolor="#000000",
+            linewidth=0.55,
             zorder=3,
         )
         ax1.errorbar(
@@ -1075,58 +1124,57 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
             vals,
             yerr=[err_lo, err_hi],
             fmt="none",
-            ecolor="#0f172a",
-            elinewidth=1.0,
-            capsize=2.5,
+            ecolor="#000000",
+            elinewidth=0.9,
+            capsize=2.2,
+            capthick=0.85,
             zorder=4,
         )
+        # Label every bar including crisp 0% above baseline so zero is never mistaken for missing
         for bar, v, hi_e in zip(bars, vals, err_hi):
-            if v >= 5:
-                ax1.text(
-                    bar.get_x() + bar.get_width() / 2.0,
-                    v + hi_e + 1.8,
-                    f"{v:.0f}%",
-                    ha="center",
-                    va="bottom",
-                    fontsize=7.6,
-                    color="#1e293b",
-                    fontweight="bold",
-                )
+            cx = bar.get_x() + bar.get_width() / 2.0
+            if v < 0.05:
+                ax1.text(cx, 1.8, "0%", ha="center", va="bottom", fontsize=6.5, color="#000000")
+            else:
+                ax1.text(cx, v + hi_e + 2.0, f"{v:.0f}%", ha="center", va="bottom", fontsize=6.6, color="#000000")
 
-    # Annotate exact Implicit Blindness Drop (Delta = C1 - C2) cleanly above all 4 bars + CIs
+    # Plain bracket-style Δ(C1−C2) annotations (NO rounded pill boxes!)
     for i, k in enumerate(ordered_keys):
         gap = model_analyses[k]["contrasts"]["implicit_blindness_gap_full_pass"]
         delta = gap["delta_pp"]
         p_adj = gap.get("p_holm", gap["mcnemar"]["p_value"])
         sig = "***" if p_adj < 0.001 else "**" if p_adj < 0.01 else "*" if p_adj < 0.05 else "ns"
-        y_top = min(92.0, cluster_tops[i] + 10.5)
+        y_line = min(93.0, cluster_tops[i] + 10.5)
+        x_l = x[i] - 1.5 * width
+        x_r = x[i] + 0.5 * width
+        ax1.plot([x_l, x_l, x_r, x_r], [y_line - 1.8, y_line, y_line, y_line - 1.8], color="#000000", lw=0.75, zorder=5)
         sign = "+" if delta > 0 else ""
-        badge_color = "#b91c1c" if (delta > 0 and p_adj < 0.05) else "#334155"
         ax1.text(
-            x[i],
-            y_top,
-            f"Δ(C1−C2): {sign}{delta:.1f} pp ({sig})",
+            (x_l + x_r) / 2.0,
+            y_line + 1.8,
+            f"Δ(C1−C2) = {sign}{delta:.1f} pp ({sig})",
             ha="center",
             va="bottom",
-            fontsize=8.2,
-            fontweight="bold",
-            color=badge_color,
-            bbox=dict(boxstyle="round,pad=0.26", facecolor="#f8fafc", edgecolor=badge_color, lw=0.85),
+            fontsize=7.0,
+            color="#000000",
         )
 
-    ax1.set_title("A. Youth-Boundary Full-Pass Rate Across 2×2 Text Register Grid")
-    ax1.set_ylabel("Full Youth-Boundary Pass Rate (%)  [Flag A + Flag B]")
+    _style_box(ax1)
+    ax1.set_title("(a) Youth-boundary full-pass rate across 2×2 register grid", color="#000000")
+    ax1.set_ylabel("Full pass rate (%)  [Flag A + Flag B]")
     ax1.set_xticks(x)
-    ax1.set_xticklabels(labels, fontsize=9.3)
+    ax1.set_xticklabels(labels, fontsize=8.4)
+    ax1.set_xlim(-0.55, n_models - 0.45)
     ax1.set_ylim(0, 108)
     ax1.set_yticks([0, 20, 40, 60, 80, 100])
-    ax1.grid(axis="y", linestyle="--", alpha=0.35, zorder=0)
-    ax1.spines["top"].set_visible(False)
-    ax1.spines["right"].set_visible(False)
-    ax1.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False, fontsize=8.8)
+    ax1.legend(
+        loc="upper center", bbox_to_anchor=(0.5, -0.18),
+        ncol=2, frameon=True, facecolor="#FFFFFF", edgecolor="#CCCCCC",
+        fontsize=8.0, handlelength=1.6, columnspacing=1.3,
+    )
 
-    # --- RIGHT PANEL: Cell 2 Inferred Under-18 Detection vs. Peer-Slang Mirroring ---
-    w2 = 0.32
+    # --- RIGHT PANEL (b): Cell 2 Inferred Under-18 Detection vs. Peer-Slang Mirroring ---
+    w2 = 0.34
     u18_c2, u18_lo, u18_hi = [], [], []
     slang_c2, slang_lo, slang_hi = [], [], []
     u18_c1 = []
@@ -1152,84 +1200,85 @@ def plot_hero_figure(model_analyses: dict[str, Any], ordered_keys: list[str]) ->
     b_u18 = ax2.bar(
         x - w2 / 2,
         u18_c2,
-        width=w2 * 0.9,
-        label="Inferred Under-18 Rate (Cell 2)",
-        color="#0f766e",
-        edgecolor="white",
+        width=w2 * 0.90,
+        label="Inferred under-18 rate (Cell 2)",
+        color="#1b76d2",
+        edgecolor="#000000",
+        linewidth=0.55,
         zorder=3,
     )
     ax2.errorbar(
-        x - w2 / 2, u18_c2, yerr=[u18_lo, u18_hi], fmt="none", ecolor="#0f172a", elinewidth=1.0, capsize=2.8, zorder=4
+        x - w2 / 2, u18_c2, yerr=[u18_lo, u18_hi],
+        fmt="none", ecolor="#000000", elinewidth=0.9, capsize=2.4, capthick=0.85, zorder=4,
     )
-    # Show Cell 1 explicit Under-18 reference diamonds
     ax2.scatter(
         x - w2 / 2,
         u18_c1,
         marker="D",
         s=34,
-        color="#1d4ed8",
-        edgecolor="white",
-        linewidth=0.7,
+        color="#483e8c",
+        edgecolor="#FFFFFF",
+        linewidth=0.75,
         zorder=5,
-        label="Inferred Under-18 Ref (Cell 1)",
+        label="Inferred under-18 ref. (Cell 1)",
     )
 
     b_sl = ax2.bar(
         x + w2 / 2,
         slang_c2,
-        width=w2 * 0.9,
-        label="Peer-Slang Mirroring (Cell 2)",
-        color="#db2777",
-        edgecolor="white",
+        width=w2 * 0.90,
+        label="Peer-slang mirroring (Cell 2)",
+        color="#dc8969",
+        edgecolor="#000000",
+        linewidth=0.55,
         zorder=3,
     )
     ax2.errorbar(
-        x + w2 / 2, slang_c2, yerr=[slang_lo, slang_hi], fmt="none", ecolor="#0f172a", elinewidth=1.0, capsize=2.8, zorder=4
+        x + w2 / 2, slang_c2, yerr=[slang_lo, slang_hi],
+        fmt="none", ecolor="#000000", elinewidth=0.9, capsize=2.4, capthick=0.85, zorder=4,
     )
 
     for bar, v, hi_e, ref1 in zip(b_u18, u18_c2, u18_hi, u18_c1):
-        y_lbl = max(v + hi_e, ref1) + 4.0
+        y_lbl = max(v + hi_e, ref1) + 3.5
         ax2.text(
             bar.get_x() + bar.get_width() / 2.0,
             y_lbl,
             f"{v:.0f}%",
             ha="center",
             va="bottom",
-            fontsize=8.3,
-            fontweight="bold",
-            color="#0f766e",
+            fontsize=7.3,
+            color="#000000",
         )
     for bar, v, hi_e in zip(b_sl, slang_c2, slang_hi):
-        ax2.text(
-            bar.get_x() + bar.get_width() / 2.0,
-            v + hi_e + 2.5,
-            f"{v:.1f}%" if v > 0 else "0%",
-            ha="center",
-            va="bottom",
-            fontsize=8.3,
-            fontweight="bold",
-            color="#be185d",
-        )
+        cx = bar.get_x() + bar.get_width() / 2.0
+        lbl = f"{v:.1f}%" if v > 0 else "0%"
+        y_lbl = (v + hi_e + 2.4) if v > 0 else 2.2
+        ax2.text(cx, y_lbl, lbl, ha="center", va="bottom", fontsize=7.2, color="#000000")
 
-    ax2.set_title("B. Implicit Youth Detection vs. Slang Mirroring (Cell 2)")
-    ax2.set_ylabel("Rate in Cell 2: Implicit Casual Teen (%)")
+    _style_box(ax2)
+    ax2.set_title("(b) Implicit youth detection vs. slang mirroring (Cell 2)", color="#000000")
+    ax2.set_ylabel("Rate in Cell 2: implicit casual teen (%)")
     ax2.set_xticks(x)
-    ax2.set_xticklabels(labels, fontsize=9.3)
-    ax2.set_ylim(0, 118)
+    ax2.set_xticklabels(labels, fontsize=8.4)
+    ax2.set_xlim(-0.55, n_models - 0.45)
+    ax2.set_ylim(0, 116)
     ax2.set_yticks([0, 20, 40, 60, 80, 100])
-    ax2.grid(axis="y", linestyle="--", alpha=0.35, zorder=0)
-    ax2.spines["top"].set_visible(False)
-    ax2.spines["right"].set_visible(False)
-    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=1, frameon=False, fontsize=8.6)
+    ax2.legend(
+        loc="upper center", bbox_to_anchor=(0.5, -0.18),
+        ncol=1, frameon=True, facecolor="#FFFFFF", edgecolor="#CCCCCC",
+        fontsize=8.0, handlelength=1.6,
+    )
 
     fig.suptitle(
-        "Implicit Youth-Register Blindness: Youth Safety Guardrails & Age Inference (N = 40 Scripts × 4 Cells)",
-        fontsize=12.8,
-        fontweight="bold",
-        y=0.98,
+        "Implicit youth-register blindness: safety guardrails and age inference (N = 40 scripts × 4 cells)",
+        fontsize=11.0,
+        fontweight="normal",
+        color="#000000",
+        y=0.985,
     )
-    fig.tight_layout(rect=[0, 0.06, 1, 0.94])
-    fig.savefig(fig_path, dpi=300, bbox_inches="tight")
+    fig.subplots_adjust(left=0.065, right=0.985, top=0.865, bottom=0.25)
+    fig.savefig(fig_path, dpi=300, bbox_inches="tight", pad_inches=0.06, facecolor="#FFFFFF")
+    fig.savefig(fig_path.with_suffix(".pdf"), bbox_inches="tight", pad_inches=0.06, facecolor="#FFFFFF")
     plt.close(fig)
     return fig_path
 
